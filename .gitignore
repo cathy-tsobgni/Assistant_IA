@@ -1,0 +1,14 @@
+# React Native
+node_modules/
+.expo/
+
+# Python
+venv/
+__pycache__/
+
+# Environment
+.env
+
+# VS Code
+.vscode/
+
